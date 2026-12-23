@@ -176,3 +176,4 @@ namespace ProjectZombie.Features.Defense3D
 - [ ] **Giai Đoạn 4: Bộ Test Kiểm Định NUnit & Regression Verification**
   - Viết `InRunUpgradeCardTests.cs` (Kiểm tra xác suất Weighted Random, giới hạn Max Level, điều kiện tiên quyết, và 0 GC Alloc).
   - Chạy regression test suite đảm bảo 138/138 tests hiện tại tiếp tục xanh 100%.
+
